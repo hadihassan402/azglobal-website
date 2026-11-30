@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AZ Global Business</title>
+<meta name="description" content="AZ Global Business L.L.C: local distributor in Oman for Arsan, Intek, Alphi, DCP and Nuolian Group. Distribution, logistics and technical support from Khazaen Economic City, Barka.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600&display=swap">
+<style>
+/* Layout: brochure-led. Navy bands alternate with light paper sections; a short red rule marks every section label. */
+:root{
+  --navy:#0f2747;
+  --navy-deep:#0a1c35;
+  --red:#d6202f;
+  --paper:#ffffff;
+  --mist:#eef1f5;
+  --ink:#16243a;
+  --muted:#56627a;
+  --line:#d7dde6;
+  --on-navy:#ffffff;
+  --on-navy-muted:#b9c4d6;
+  --tile:#ffffff;
+  --display:"Oswald","Arial Narrow",Impact,sans-serif;
+  --body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --label:"Barlow Condensed","Arial Narrow",sans-serif;
+  --wrap:1180px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --navy:#10284a;--navy-deep:#081629;--red:#ef3a48;--paper:#0b1526;--mist:#111f35;
+  --ink:#e6ebf3;--muted:#9eabc0;--line:#24344f;--on-navy:#ffffff;--on-navy-muted:#b9c4d6;--tile:#ffffff;color-scheme:dark}}
+:root[data-theme="dark"]{
+  --navy:#10284a;--navy-deep:#081629;--red:#ef3a48;--paper:#0b1526;--mist:#111f35;
+  --ink:#e6ebf3;--muted:#9eabc0;--line:#24344f;--on-navy:#ffffff;--on-navy-muted:#b9c4d6;--tile:#ffffff;color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--navy-deep)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:600;text-transform:uppercase;line-height:1.08;letter-spacing:.005em;margin:0;text-wrap:balance}
+h2{font-size:clamp(2rem,4.2vw,3rem)}
+h3{font-size:1.15rem;letter-spacing:.02em}
+p{margin:0}
+.eyebrow{display:flex;align-items:center;gap:12px;font-family:var(--label);font-weight:600;font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin-bottom:14px}
+.eyebrow::before{content:"";width:34px;height:3px;background:var(--red);flex:none}
+.lead{color:var(--muted);max-width:64ch;margin-top:14px}
+section{padding-block:clamp(56px,8vw,96px)}
+.band{background:var(--navy);color:var(--on-navy)}
+.band .lead,.band p{color:var(--on-navy-muted)}
+.band h2,.band h3{color:var(--on-navy)}
+.mist{background:var(--mist)}
+
+/* Header */
+header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--navy-deep);color:var(--on-navy);border-bottom:3px solid var(--red)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px;padding-block:8px}
+.brand{display:flex;align-items:center;background:#fff;padding:4px 8px;border-radius:2px;flex:none}
+.brand img{height:40px;width:auto;display:block}
+nav.main ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;flex-wrap:wrap}
+nav.main a{display:block;text-decoration:none;font-family:var(--label);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.85rem;padding:8px 12px;color:var(--on-navy-muted)}
+nav.main a:hover{color:var(--on-navy)}
+nav.main a.cta{background:var(--red);color:#fff}
+.menu-btn{display:none;background:none;border:1px solid rgba(255,255,255,.35);color:#fff;font-family:var(--label);letter-spacing:.14em;text-transform:uppercase;font-weight:600;padding:8px 12px;cursor:pointer}
+@media (max-width:900px){
+  .menu-btn{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:var(--navy-deep);border-bottom:3px solid var(--red)}
+  nav.main ul{flex-direction:column;padding:8px max(20px,env(safe-area-inset-right,0px)) 16px max(20px,env(safe-area-inset-left,0px))}
+  nav.main a{padding:12px 0;font-size:.95rem}
+  nav.main a.cta{padding:12px 14px;margin-top:6px;text-align:center}
+}
+
+/* Hero */
+.hero{background:var(--navy);color:var(--on-navy)}
+.hero-top{padding-block:clamp(48px,7vw,88px) clamp(36px,5vw,56px)}
+.hero h1{font-size:clamp(2.6rem,7vw,5.2rem);font-weight:700;max-width:14ch}
+.hero .eyebrow{color:#fff}
+.hero .lead{color:var(--on-navy-muted);font-size:1.12rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-block;text-decoration:none;font-family:var(--label);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.95rem;padding:14px 22px;border:2px solid var(--red);background:var(--red);color:#fff}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.5)}
+.btn:hover{filter:brightness(1.08)}
+.hero-photo{position:relative}
+.hero-photo img{display:block;width:100%;height:clamp(240px,38vw,460px);object-fit:cover;object-position:center 60%}
+.hero-photo .tag{position:absolute;left:max(20px,env(safe-area-inset-left,0px));bottom:20px;background:var(--red);color:#fff;font-family:var(--label);font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;padding:8px 14px}
+@media (min-width:1220px){.hero-photo .tag{left:calc((100% - var(--wrap))/2 + 20px)}}
+
+/* Distributor strip */
+.strip{background:var(--paper);border-bottom:1px solid var(--line);padding-block:28px}
+.strip .wrap{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.strip .label{font-family:var(--label);font-weight:600;letter-spacing:.2em;text-transform:uppercase;font-size:.8rem;color:var(--muted)}
+.logos{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.logo-tile{background:var(--tile);border:1px solid var(--line);height:64px;display:flex;align-items:center;justify-content:center;padding:6px 10px}
+.logo-tile img{max-height:50px;width:auto;display:block}
+
+/* About */
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,72px);align-items:start}
+.two>*{min-width:0}
+@media (max-width:860px){.two{grid-template-columns:1fr}}
+.checks{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+.checks li{display:grid;grid-template-columns:22px 1fr;gap:12px;align-items:start}
+.checks li::before{content:"";width:14px;height:8px;border-left:2.5px solid var(--red);border-bottom:2.5px solid var(--red);transform:rotate(-45deg) translate(2px,4px)}
+.panel{border-top:3px solid var(--navy);padding-top:20px}
+.panel h3{margin-bottom:6px}
+
+/* Values */
+.values{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 40px;margin-top:36px}
+.value{border-top:1px solid rgba(255,255,255,.22);padding-block:22px}
+.value h3{margin-bottom:6px}
+
+/* Vision */
+.vision-quote{font-family:var(--display);font-weight:500;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.25;text-transform:none;max-width:30ch;margin-top:10px;color:var(--ink)}
+.vision-sub{color:var(--muted);margin-top:14px;max-width:62ch}
+.mission{border-left:3px solid var(--red);padding-left:24px}
+.mission p{color:var(--ink)}
+
+/* Portfolio */
+.lines{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+@media (max-width:980px){.lines{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.lines{grid-template-columns:1fr}}
+.line-card{background:var(--paper);border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:14px;text-decoration:none}
+.line-card:hover{border-color:var(--red)}
+.line-card .logo-row{display:flex;gap:8px;flex-wrap:wrap}
+.line-card .logo-tile{height:56px;border:none;padding:4px 6px}
+.line-card .logo-tile img{max-height:44px}
+.line-card .who{font-family:var(--label);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:var(--muted)}
+.line-card .go{margin-top:auto;font-family:var(--label);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:var(--red)}
+
+/* Brand sections */
+.brand-head{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap}
+.brand-head .logo-tile{height:92px;padding:10px 16px}
+.brand-head .logo-tile img{max-height:72px}
+.brand-sub{color:var(--muted);margin-top:8px;font-size:1.05rem}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:32px;background:var(--mist);border-top:3px solid var(--navy)}
+.facts>div{padding:18px 20px;min-width:0}
+.facts>div+div{border-left:1px solid var(--line)}
+.facts b{display:block;font-family:var(--display);font-weight:600;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--red);line-height:1.1;font-variant-numeric:tabular-nums}
+.facts span{display:block;font-size:.9rem;color:var(--muted);margin-top:4px}
+@media (max-width:720px){.facts{grid-template-columns:repeat(2,1fr)}.facts>div:nth-child(3){border-left:none}.facts>div:nth-child(n+3){border-top:1px solid var(--line)}}
+.brand-body{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:clamp(24px,4vw,48px);margin-top:36px}
+.brand-body>*{min-width:0}
+@media (max-width:900px){.brand-body{grid-template-columns:1fr 1fr}.brand-body>.about{grid-column:1/-1}}
+@media (max-width:560px){.brand-body{grid-template-columns:1fr}}
+.brand-body h3{margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.brand-body .about p+p{margin-top:12px}
+.brand-body .about p{color:var(--muted)}
+.plain{list-style:none;margin:0;padding:0}
+.plain li{padding-block:8px;border-bottom:1px solid var(--line)}
+.checks.tight{margin-top:0;gap:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--line);background:var(--mist);padding:6px 12px;font-size:.92rem}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:10px;font-family:var(--label);font-weight:600;letter-spacing:.16em;text-transform:uppercase;font-size:.85rem}
+.meta em{font-style:normal;color:var(--red);margin-right:6px}
+.partner{padding-block:36px;border-top:1px solid var(--line)}
+.partner:first-of-type{border-top:none;padding-top:8px}
+.partner-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:clamp(24px,4vw,48px);margin-top:22px}
+.partner-grid>*{min-width:0}
+@media (max-width:900px){.partner-grid{grid-template-columns:1fr 1fr}.partner-grid>p{grid-column:1/-1}}
+@media (max-width:560px){.partner-grid{grid-template-columns:1fr}}
+.partner-grid>p{color:var(--muted)}
+.partner-top{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.partner-top .logo-tile{height:72px}
+.partner-top .logo-tile img{max-height:58px}
+.partner-top h3{font-size:1.6rem}
+.note{margin-top:28px;background:var(--mist);border-left:3px solid var(--navy);padding:16px 20px;color:var(--muted)}
+.note b{color:var(--ink)}
+
+/* Placeholder marker */
+.ph{display:inline-block;border:1.5px dashed var(--red);color:var(--red);font-family:var(--label);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.75rem;padding:3px 8px;vertical-align:middle}
+
+/* Logistics */
+.big3{display:grid;grid-template-columns:repeat(3,1fr);margin-top:36px;background:var(--navy-deep);border-top:3px solid var(--red)}
+.big3>div{padding:24px;min-width:0}
+.big3>div+div{border-left:1px solid rgba(255,255,255,.14)}
+.big3 b{display:block;font-family:var(--display);font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);color:#fff;line-height:1.1}
+.big3 span{color:var(--on-navy-muted);font-size:.95rem}
+@media (max-width:720px){.big3{grid-template-columns:1fr}.big3>div+div{border-left:none;border-top:1px solid rgba(255,255,255,.14)}}
+.grid6{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 40px;margin-top:28px}
+.grid6>div{border-top:1px solid rgba(255,255,255,.22);padding-block:20px}
+.grid6 h3{margin-bottom:6px}
+
+/* Contact */
+.contact{background:var(--navy-deep);color:var(--on-navy)}
+.contact h2{font-size:clamp(2.2rem,5.5vw,4rem);font-weight:700;max-width:16ch}
+.contact .eyebrow{color:#fff}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);margin-top:40px}
+.cgrid>*{min-width:0}
+@media (max-width:820px){.cgrid{grid-template-columns:1fr}}
+dl.cdl{margin:0;display:grid;grid-template-columns:110px 1fr;gap:16px 20px}
+dl.cdl dt{font-family:var(--label);font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;color:var(--on-navy-muted);padding-top:3px}
+dl.cdl dd{margin:0;font-size:1.08rem;overflow-wrap:anywhere}
+dl.cdl a{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35)}
+.copy{margin-left:10px;background:none;border:1px solid rgba(255,255,255,.35);color:var(--on-navy-muted);font:600 .72rem/1 var(--label);letter-spacing:.14em;text-transform:uppercase;padding:5px 8px;cursor:pointer;vertical-align:middle}
+.copy:hover{color:#fff}
+.map-ph{border:1.5px dashed rgba(255,255,255,.35);min-height:240px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:10px;padding:22px;background:rgba(255,255,255,.03)}
+.map-ph p{color:var(--on-navy-muted)}
+.map-ph .ph{border-color:#ff8a93;color:#ff8a93}
+@media (max-width:480px){dl.cdl{grid-template-columns:1fr;gap:4px}dl.cdl dd{margin-bottom:14px}}
+
+footer.site{background:var(--navy-deep);color:var(--on-navy-muted);border-top:1px solid rgba(255,255,255,.12);padding-block:24px;font-size:.88rem}
+footer.site .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="AZ Global Business L.L.C home"><img src="assets/az-global-logo.jpg" alt="AZ Global Business L.L.C logo"></a>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main" id="main-nav">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#vision">Vision</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#logistics">Logistics</a></li>
+        <li><a class="cta" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding-block:0">
+    <div class="wrap hero-top">
+      <div class="eyebrow">Distribution · Logistics · Technical support</div>
+      <h1>Your trusted distribution partner in Oman &amp; the GCC</h1>
+      <p class="lead">Local distributor for globally renowned brands in geosynthetics, formwork and scaffolding, expansion joints and bearings, and construction chemicals. Operating from Khazaen Economic City, Barka.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#portfolio">View our portfolio</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="assets/warehouse-barka.jpg" alt="AZ Global warehouse at Khazaen Economic City, Barka">
+      <div class="tag">Khazaen Economic City · Barka · Sultanate of Oman</div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap">
+      <span class="label">Local distributor for</span>
+      <div class="logos">
+        <div class="logo-tile"><img src="assets/brand-nuolian.jpg" alt="Nuolian Group"></div>
+        <div class="logo-tile"><img src="assets/brand-intek.jpg" alt="Intek Formwork and Scaffolding"></div>
+        <div class="logo-tile"><img src="assets/brand-alphi.jpg" alt="Alphi Middle East"></div>
+        <div class="logo-tile"><img src="assets/brand-arsan.jpg" alt="Arsan"></div>
+        <div class="logo-tile"><img src="assets/brand-dcp.jpg" alt="DCP, Don Construction Products"></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap two">
+      <div>
+        <div class="eyebrow">About us</div>
+        <h2>Who we are</h2>
+        <p class="lead">AZ Global Business L.L.C provides reliable services across a range of industries. As a local distributor for several globally renowned brands, we are committed to delivering value-driven solutions, operational excellence and long-term partnerships.</p>
+        <p class="lead">Our expertise spans technical procurement, logistics, warehousing and technical support, enabling us to meet the diverse requirements of industrial, commercial and government clients, both locally and regionally.</p>
+      </div>
+      <div class="panel">
+        <h3>Our strengths</h3>
+        <ul class="checks">
+          <li>Local distribution of globally reputed brands</li>
+          <li>Strong supply chain and sourcing capabilities</li>
+          <li>State-of-the-art warehousing and logistics infrastructure</li>
+          <li>Technical product knowledge and after-sales support</li>
+          <li>Commitment to quality, compliance and customer satisfaction</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="eyebrow">Core values</div>
+      <h2>What we stand by</h2>
+      <p class="lead">To provide our customers with the best possible service, we remain strongly committed to these values.</p>
+      <div class="values">
+        <div class="value"><h3>Integrity</h3><p>Honesty, transparency and accountability, building trust with every transaction.</p></div>
+        <div class="value"><h3>Reliability</h3><p>Consistent quality and dependable service our clients can count on, every time.</p></div>
+        <div class="value"><h3>Customer commitment</h3><p>Understanding our customers' needs and exceeding expectations with tailored solutions.</p></div>
+        <div class="value"><h3>Quality assurance</h3><p>Only the highest-grade materials, sourced responsibly and delivered with precision.</p></div>
+        <div class="value"><h3>Partnership &amp; collaboration</h3><p>Long-term relationships with clients, suppliers and partners, to grow and succeed together.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="vision">
+    <div class="wrap two">
+      <div>
+        <div class="eyebrow">Our vision</div>
+        <p class="vision-quote">To be a leading and trusted distribution and solutions partner in Oman and the GCC, recognized for excellence in quality, reliability and technical expertise.</p>
+        <p class="vision-sub">…while creating sustainable value through long-term partnerships and responsible business practices.</p>
+      </div>
+      <div class="mission">
+        <div class="eyebrow">Our mission</div>
+        <p>To deliver high-quality products and integrated supply solutions through exclusive global partnerships, supported by efficient logistics, technical competence and customer-centric service. We are committed to supporting project success, exceeding customer expectations and contributing to the sustainable development of the markets we serve.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="mist">
+    <div class="wrap">
+      <div class="eyebrow">Our portfolio</div>
+      <h2>Four specialist product lines</h2>
+      <p class="lead">Each backed by an established international manufacturer.</p>
+      <div class="lines">
+        <a class="line-card" href="#geosynthetics">
+          <div class="logo-row"><div class="logo-tile"><img src="assets/brand-nuolian.jpg" alt=""></div></div>
+          <h3>Geosynthetics</h3><span class="who">Nuolian Group</span><span class="go">Details →</span>
+        </a>
+        <a class="line-card" href="#formwork">
+          <div class="logo-row"><div class="logo-tile"><img src="assets/brand-intek.jpg" alt=""></div><div class="logo-tile"><img src="assets/brand-alphi.jpg" alt=""></div></div>
+          <h3>Formwork &amp; scaffolding</h3><span class="who">Intek · Alphi</span><span class="go">Details →</span>
+        </a>
+        <a class="line-card" href="#arsan">
+          <div class="logo-row"><div class="logo-tile"><img src="assets/brand-arsan.jpg" alt=""></div></div>
+          <h3>Expansion joints &amp; bearings</h3><span class="who">Arsan</span><span class="go">Details →</span>
+        </a>
+        <a class="line-card" href="#dcp">
+          <div class="logo-row"><div class="logo-tile"><img src="assets/brand-dcp.jpg" alt=""></div></div>
+          <h3>Construction chemicals</h3><span class="who">DCP</span><span class="go">Details →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Arsan -->
+  <section id="arsan">
+    <div class="wrap">
+      <div class="brand-head">
+        <div>
+          <div class="eyebrow">Expansion joints &amp; bearings</div>
+          <h2>Arsan</h2>
+          <p class="brand-sub">Structural &amp; seismic bearings · Expansion joints · Seals</p>
+        </div>
+        <div class="logo-tile"><img src="assets/brand-arsan.jpg" alt="Arsan logo"></div>
+      </div>
+      <div class="facts">
+        <div><b>1957</b><span>Established</span></div>
+        <div><b>65%</b><span>Of production exported</span></div>
+        <div><b>60+</b><span>Countries, mainly Western Europe</span></div>
+        <div><b>Türkiye</b><span>Manufactured in</span></div>
+      </div>
+      <div class="brand-body">
+        <div class="about">
+          <h3>About Arsan</h3>
+          <p>A leading Turkish manufacturer since 1957, Arsan is a trusted producer of structural and seismic bearings, expansion joints, pipe seals and tunnel segment seals, with a strong focus on innovation and quality.</p>
+          <p>Its seismic isolation range, including lead core rubber bearings and friction pendulum systems, is backed by in-house design, rigorous testing and high-performance manufacturing, ensuring the safety and longevity of infrastructure worldwide.</p>
+        </div>
+        <div>
+          <h3>Core products</h3>
+          <ul class="plain">
+            <li>Elastomeric bearings</li><li>Spherical bearings</li><li>Rubber bearings</li><li>Pot bearings</li><li>Expansion joints</li><li>Rubber extrusions</li><li>Concrete gaskets</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Key strengths</h3>
+          <ul class="checks tight">
+            <li>High movement &amp; load capacity</li><li>Durable, resistant materials</li><li>Advanced engineering &amp; design</li><li>High-quality components</li><li>European certified</li><li>Built to last</li><li>Excellent water tightness</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formwork -->
+  <section id="formwork" class="mist">
+    <div class="wrap">
+      <div class="eyebrow">Formwork &amp; scaffolding</div>
+      <h2>Two specialists. One local partner.</h2>
+
+      <div class="partner" style="margin-top:28px">
+        <div class="partner-top">
+          <div class="logo-tile"><img src="assets/brand-intek.jpg" alt="Intek logo"></div>
+          <div>
+            <h3>Intek</h3>
+            <div class="meta"><span><em>Est.</em>1989</span><span><em>Base</em>Türkiye</span><span><em>Exports</em>40+ countries</span></div>
+          </div>
+        </div>
+        <div class="partner-grid">
+          <p>A global name in formwork and scaffolding systems, Intek operates state-of-the-art facilities in Gebze and Düzce, combining advanced automation with expert craftsmanship. Known for high quality and safety standards, it delivers precision-engineered, efficient and innovative solutions to projects worldwide, including Europe.</p>
+          <div><h3 style="margin-bottom:12px">Core products</h3><div class="chips"><span>Climbing systems</span><span>Slab systems</span><span>Scaffolding systems</span><span>Safety systems</span><span>Single-sided support systems</span></div></div>
+          <div><h3 style="margin-bottom:12px">Key strengths</h3><ul class="checks tight"><li>Engineering-driven design &amp; safety</li><li>Efficiency and ease of use</li><li>Versatility and adaptability</li><li>Logistics and customer service</li></ul></div>
+        </div>
+      </div>
+
+      <div class="partner">
+        <div class="partner-top">
+          <div class="logo-tile"><img src="assets/brand-alphi.jpg" alt="Alphi Middle East logo"></div>
+          <div>
+            <h3>Alphi</h3>
+            <div class="meta"><span><em>Est.</em>1995</span><span><em>Base</em>France</span><span><em>Regional</em>Qatar branch</span></div>
+          </div>
+        </div>
+        <div class="partner-grid">
+          <p>A French company offering a complete range of formwork and shoring solutions, Alphi is trusted by world construction leaders including Vinci, Bouygues, Eiffage and Spie. Its innovative, safe and sustainable systems raise site productivity while reducing physical strain on workers, supporting major projects across the Middle East.</p>
+          <div><h3 style="margin-bottom:12px">Core products</h3><div class="chips"><span>Wall formwork</span><span>Slab formwork</span><span>Props</span><span>Beams</span><span>Shoring</span><span>Safety systems</span><span>Accessories &amp; consumables</span></div></div>
+          <div><h3 style="margin-bottom:12px">Key strengths</h3><ul class="checks tight"><li>Specialized modular versatility</li><li>Proven global track record</li><li>Comprehensive project support</li><li>High-quality engineering solutions</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DCP -->
+  <section id="dcp">
+    <div class="wrap">
+      <div class="brand-head">
+        <div>
+          <div class="eyebrow">Construction chemicals</div>
+          <h2>DCP</h2>
+          <p class="brand-sub">Don Construction Products</p>
+        </div>
+        <div class="logo-tile"><img src="assets/brand-dcp.jpg" alt="DCP logo"></div>
+      </div>
+      <div class="facts">
+        <div><b>1927</b><span>Established</span></div>
+        <div><b>90+</b><span>Years of industry expertise</span></div>
+        <div><b>35+</b><span>Countries in its distribution network</span></div>
+        <div><b>GCC</b><span>Local stock &amp; technical teams</span></div>
+      </div>
+      <div class="brand-body">
+        <div class="about">
+          <h3>About DCP</h3>
+          <p>A globally recognized manufacturer of construction materials and specialty chemicals, DCP delivers innovative solutions for civil engineering, general construction and finishing across Europe, the Middle East, Africa, Asia and North America. Multiple manufacturing facilities and strong technical support let it meet international standards and project-specific requirements, enhancing durability, efficiency and sustainability.</p>
+          <p><b style="color:var(--ink)">Digital &amp; technical support.</b> Product Selector, Color Selector and Quantity Calculator tools, backed by expert technical and on-site assistance.</p>
+          <p><b style="color:var(--ink)">Regional presence.</b> DCP Saudi operates across Riyadh, Jeddah and Dammam, supporting projects throughout Saudi Arabia and the GCC with local stock, logistics and technical teams.</p>
+        </div>
+        <div>
+          <h3>Core products</h3>
+          <ul class="plain">
+            <li>Concrete admixtures</li><li>Grouts &amp; anchoring systems</li><li>Concrete repair solutions</li><li>Waterproofing &amp; sealants</li><li>Flooring systems</li><li>Surface treatments</li><li>Adhesives &amp; tile fixing</li><li>Protective coatings</li><li>Structural strengthening</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Key strengths</h3>
+          <ul class="checks tight">
+            <li>Nearly a century of innovation</li><li>Global manufacturing &amp; supply network</li><li>Comprehensive construction solutions</li><li>Strong technical &amp; digital support</li><li>Proven quality and reliability</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Geosynthetics -->
+  <section id="geosynthetics" class="mist">
+    <div class="wrap">
+      <div class="brand-head">
+        <div>
+          <div class="eyebrow">Geosynthetics</div>
+          <h2>Nuolian Group</h2>
+          <p class="brand-sub">Geosynthetics</p>
+        </div>
+        <div class="logo-tile"><img src="assets/brand-nuolian.jpg" alt="Nuolian Group logo"></div>
+      </div>
+      <div class="note"><span class="ph">Placeholder</span> <b>Product details to be added.</b> The company profile names Nuolian Group as the geosynthetics partner but does not include a description, product list or key facts. This section will be completed once that information is provided.</div>
+    </div>
+  </section>
+
+  <!-- Logistics -->
+  <section id="logistics" class="band">
+    <div class="wrap">
+      <div class="eyebrow">Warehouse &amp; logistics</div>
+      <h2>Built for supply continuity</h2>
+      <p class="lead">We operate from Khazaen Economic City, Barka, one of Oman's most strategic and fastest-developing logistics and industrial hubs. Our location and infrastructure give us efficient market coverage, supply continuity and dependable service delivery.</p>
+      <div class="big3">
+        <div><b>7,500 m²</b><span>Industrial land in Oman's premier economic zone</span></div>
+        <div><b>Barka</b><span>Strategic proximity to Muscat</span></div>
+        <div><b>Sohar Port</b><span>Direct access to seaports, highways and regional corridors</span></div>
+      </div>
+      <div class="grid6">
+        <div><h3>Purpose-built warehouse</h3><p>Organized storage, safe material handling and efficient order fulfilment to international standards.</p></div>
+        <div><h3>Dedicated inventory management</h3><p>Product authenticity, batch traceability and consistent availability for exclusive brands.</p></div>
+        <div><h3>Stock on hand</h3><p>Fast-moving and project-critical materials held locally for rapid response to urgent site needs.</p></div>
+        <div><h3>Optimized logistics</h3><p>Timely deliveries, flexible dispatch schedules and just-in-time supply for complex timelines.</p></div>
+        <div><h3>Large &amp; multi-site projects</h3><p>Controlled storage, phased deliveries and coordinated logistics planning.</p></div>
+        <div><h3>Long-term partner</h3><p>Product availability, supply stability and efficiency throughout the project lifecycle.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="eyebrow">Get in touch</div>
+      <h2>Let's build your next project together</h2>
+      <div class="cgrid">
+        <dl class="cdl">
+          <dt>Address</dt>
+          <dd>PO Box 201, PC 119<br>Khazaen Economic City, Barka<br>South Al Batinah Governorate<br>Sultanate of Oman</dd>
+          <dt>Phone</dt>
+          <dd><a href="tel:+96896574040">+968 9657 4040</a><button class="copy" type="button" data-copy="+968 9657 4040">Copy</button></dd>
+          <dt>Email</dt>
+          <dd><a href="mailto:info@azgloballlc.com">info@azgloballlc.com</a><button class="copy" type="button" data-copy="info@azgloballlc.com">Copy</button></dd>
+          <dt>CR No.</dt>
+          <dd>1584595</dd>
+        </dl>
+        <div class="map-ph">
+          <span class="ph">Placeholder</span>
+          <p>Map and directions to the warehouse will go here once the exact location link is provided.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>AZ Global Business L.L.C · CR No. 1584595</span>
+    <span>Khazaen Economic City, Barka, Sultanate of Oman</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn=document.getElementById('menu-btn'), nav=document.getElementById('main-nav');
+  function setOpen(o){btn.setAttribute('aria-expanded',o);nav.hidden=!o;}
+  var mq=window.matchMedia('(max-width:900px)');
+  function sync(){ if(mq.matches){setOpen(false);} else {nav.hidden=false;btn.setAttribute('aria-expanded','false');} }
+  sync(); mq.addEventListener ? mq.addEventListener('change',sync) : mq.addListener(sync);
+  btn.addEventListener('click',function(){setOpen(nav.hidden);});
+  nav.addEventListener('click',function(e){ if(e.target.closest('a') && mq.matches) setOpen(false); });
+  document.querySelectorAll('.copy').forEach(function(b){
+    b.addEventListener('click',function(){
+      var t=b.getAttribute('data-copy');
+      var done=function(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o;},1500);};
+      try{ navigator.clipboard.writeText(t).then(done,function(){sel(b);}); }catch(e){ sel(b); }
+    });
+  });
+  function sel(b){var a=b.previousElementSibling;var r=document.createRange();r.selectNodeContents(a);var s=getSelection();s.removeAllRanges();s.addRange(r);}
+})();
+</script>
+</body>
+</html>
